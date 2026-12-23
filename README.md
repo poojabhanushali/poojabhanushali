@@ -2,7 +2,7 @@
 
 <h1>Pooja Bhanushali</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Code&weight=500&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=M.Sc.+IT+Student;Full-Stack+Developer;Software+Developer" alt="M.Sc. IT Student, Full-Stack Developer, Software Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Code&weight=500&size=20&duration=1800&pause=500&color=7AA2F7&center=true&vCenter=true&width=560&lines=Android+Application+Developer;Mobile+App+Developer;Flutter+Developer;React+Native+Developer;Web+Developer;Frontend+Developer;Backend+Developer;Full+Stack+Developer;Software+Developer;Software+Engineer+(Fresher);Python+Developer;Java+Developer;PHP+Developer;JavaScript+Developer;React.js+Developer;Node.js+Developer;Angular+Developer;API+Developer;Database+Developer;SQL+Developer;MongoDB+Developer;AI+Application+Developer;AI+Integration+Developer;Generative+AI+Developer+(Fresher);LLM+Application+Developer;Machine+Learning+Intern;AI/ML+Intern;Data+Analyst;Junior+Data+Analyst;Data+Engineer+(Fresher);ETL+Developer;Business+Intelligence+Developer;Power+BI+Developer;Automation+Developer;Workflow+Automation+Developer;Software+Testing+Engineer+(Fresher);QA+Automation+Tester;API+Tester;Application+Support+Engineer;Technical+Support+Engineer;Cloud+Computing+Intern;IoT+Developer;Arduino+Developer;Web+Application+Developer;Application+Developer;IT+Programmer;Junior+Programmer" alt="Typing animation cycling through 47 developer roles - mobile, web, full-stack, AI, data and more" />
 
 <p>
   <a href="#about">About</a> &nbsp;·&nbsp;
@@ -24,15 +24,17 @@ My public work spans web platforms, an offline-first Flutter Android app, and a 
 
 ## Tech Stack
 
-> Technologies I've used across the projects below.
+> My stack and day-to-day toolkit.
 
 | | |
 | :-- | :-- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,dart,html,css" alt="TypeScript, JavaScript, Python, Dart, HTML, CSS" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite, Tailwind CSS" /> |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,sqlite,firebase" alt="Node.js, Express, FastAPI, PostgreSQL, SQLite, Firebase" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,php,dart,html,css,bash" alt="TypeScript, JavaScript, Python, Java, C, C++, PHP, Dart, HTML, CSS, Shell" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,vite" alt="React, Next.js, Angular, Tailwind CSS, Vite" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma" alt="Node.js, Express, FastAPI, Prisma" /> |
 | **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,android" alt="Flutter, Android" /> |
-| **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,vercel" alt="Git, GitHub, Vercel" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase" /> |
+| **AI & Data** | <img src="https://skillicons.dev/icons?i=openai,jupyter,powerbi" alt="OpenAI, Jupyter Notebook, Power BI" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,linux,arduino,xampp,vercel" alt="Git, GitHub, VS Code, PyCharm, Linux, Arduino, XAMPP, Vercel" /> |
 
 <sub>Also used across these repositories: REST APIs, Drizzle ORM, Zod, Firebase Auth, Recharts, Jest, Vitest and Playwright.</sub>
 
