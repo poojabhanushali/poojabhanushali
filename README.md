@@ -47,8 +47,9 @@ My public work spans web platforms, an offline-first Flutter Android app, and a 
 | **Databases** | MongoDB, MySQL, PostgreSQL, Firebase, DBMS, Database Management |
 | **AI, ML & Data** | OpenAI API, Gemini API, AI Integration, Large Language Models (LLMs), Generative AI, Artificial Intelligence, Machine Learning, Data Analytics, Data Engineering, ETL, Data Extraction, Data Cleaning, Data Processing, Data Visualization |
 | **Cloud & Systems** | Cloud Computing, Linux Basics, Arduino |
-| **Tools** | Git, GitHub, VS Code, PyCharm, Jupyter Notebook, XAMPP, Power BI, Microsoft Office (Excel, Word) |
+| **Tools** | Git, GitHub, Visual Studio Code, PyCharm, Jupyter Notebook, XAMPP, Power BI, Microsoft Office, Microsoft Excel, Microsoft Word |
 | **Automation & Testing** | Workflow Automation, AI Automation, Testing and Automation, API Testing |
+| **Development** | Web Development, Frontend Development, Backend Development, Full Stack Development, Software Development, Mobile App Development |
 
 ## Projects
 
@@ -143,5 +144,12 @@ Project entry template - keep the same structure when adding new work:
 </p>
 
 <p align="center"><sub>Open to internships and early-career roles across software development - full-stack, frontend, backend, mobile, AI/LLM applications, data and QA automation.</sub></p>
+
+<details>
+<summary><sub>Full list of roles I'm open to</sub></summary>
+
+<sub>Android Application Developer · Mobile App Developer · Flutter Developer · React Native Developer · Web Developer · Frontend Developer · Backend Developer · Full Stack Developer · Software Developer · Software Engineer (Fresher) · Python Developer · Java Developer · PHP Developer · JavaScript Developer · React.js Developer · Node.js Developer · Angular Developer · API Developer · Database Developer · SQL Developer · MongoDB Developer · AI Application Developer · AI Integration Developer · Generative AI Developer (Fresher) · LLM Application Developer · Machine Learning Intern · AI/ML Intern · Data Analyst · Junior Data Analyst · Data Engineer (Fresher) · ETL Developer · Business Intelligence Developer · Power BI Developer · Automation Developer · Workflow Automation Developer · Software Testing Engineer (Fresher) · QA Automation Tester · API Tester · Application Support Engineer · Technical Support Engineer · Cloud Computing Intern · IoT Developer · Arduino Developer · Web Application Developer · Application Developer · IT Programmer · Junior Programmer</sub>
+
+</details>
 
 <p align="center"><sub>Pooja Bhanushali · M.Sc. IT Student · Full-Stack Developer</sub></p>
