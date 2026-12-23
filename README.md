@@ -36,6 +36,20 @@ My public work spans web platforms, an offline-first Flutter Android app, and a 
 
 <sub>Also used across these repositories: REST APIs, Drizzle ORM, Zod, Firebase Auth, Recharts, Jest, Vitest and Playwright.</sub>
 
+### Skills
+
+| Area | Skills |
+| :-- | :-- |
+| **Languages** | HTML, CSS, JavaScript, TypeScript, Python, Java, C, C++, PHP, Dart, SQL, PL/SQL, Shell Scripting |
+| **Frontend & UI** | React.js (React 19), Next.js, Angular, AngularJS, Tailwind CSS, Vite, Java Swing, UI Development |
+| **Backend & APIs** | Node.js, Express.js, REST APIs, JWT Authentication, API Integration, Prisma |
+| **Mobile** | Flutter, React Native, Android App Development |
+| **Databases** | MongoDB, MySQL, PostgreSQL, Firebase, DBMS, Database Management |
+| **AI, ML & Data** | OpenAI API, Gemini API, AI Integration, Large Language Models (LLMs), Generative AI, Artificial Intelligence, Machine Learning, Data Analytics, Data Engineering, ETL, Data Extraction, Data Cleaning, Data Processing, Data Visualization |
+| **Cloud & Systems** | Cloud Computing, Linux Basics, Arduino |
+| **Tools** | Git, GitHub, VS Code, PyCharm, Jupyter Notebook, XAMPP, Power BI, Microsoft Office (Excel, Word) |
+| **Automation & Testing** | Workflow Automation, AI Automation, Testing and Automation, API Testing |
+
 ## Projects
 
 Four public repositories - each one a complete application, not a snippet.
@@ -128,6 +142,6 @@ Project entry template - keep the same structure when adding new work:
   <!-- Add LinkedIn / portfolio / email badges here when available. -->
 </p>
 
-<p align="center"><sub>Open to internships and full-stack / software development opportunities.</sub></p>
+<p align="center"><sub>Open to internships and early-career roles across software development - full-stack, frontend, backend, mobile, AI/LLM applications, data and QA automation.</sub></p>
 
 <p align="center"><sub>Pooja Bhanushali · M.Sc. IT Student · Full-Stack Developer</sub></p>
