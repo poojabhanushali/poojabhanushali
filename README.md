@@ -1,0 +1,133 @@
+<div align="center">
+
+<h1>Pooja Bhanushali</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Code&weight=500&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=M.Sc.+IT+Student;Full-Stack+Developer;Software+Developer" alt="M.Sc. IT Student, Full-Stack Developer, Software Developer" />
+
+<p>
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#analytics">Analytics</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
+</p>
+
+</div>
+
+## About
+
+I'm an M.Sc. IT student and full-stack developer who likes building complete products - the interface, the API, the data layer, and the tests around them.
+
+My public work spans web platforms, an offline-first Flutter Android app, and a financial sentiment and machine-learning pipeline. I care about software that behaves correctly under real rules: transactional bookings, lead allocation with quotas, and models that report their accuracy honestly.
+
+- **Interests:** full-stack & web development, mobile applications, software engineering, Python, AI/ML integration, databases & data analytics
+
+## Tech Stack
+
+> Technologies I've used across the projects below.
+
+| | |
+| :-- | :-- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,dart,html,css" alt="TypeScript, JavaScript, Python, Dart, HTML, CSS" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite, Tailwind CSS" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,sqlite,firebase" alt="Node.js, Express, FastAPI, PostgreSQL, SQLite, Firebase" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,android" alt="Flutter, Android" /> |
+| **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,vercel" alt="Git, GitHub, Vercel" /> |
+
+<sub>Also used across these repositories: REST APIs, Drizzle ORM, Zod, Firebase Auth, Recharts, Jest, Vitest and Playwright.</sub>
+
+## Projects
+
+Four public repositories - each one a complete application, not a snippet.
+
+### AI & Data
+
+#### [HengSeng - Sentiment Price Prediction Agent](https://github.com/poojabhanushali/HengSeng)
+
+> Multilingual financial sentiment intelligence and next-session price prediction for HKEX and KRX equities.
+
+- An agent pipeline that fuses social and news sentiment (Traditional Chinese, Korean, English) with technical indicators - RSI, MACD, moving averages and pivot levels
+- Walk-forward validated forecasts from baseline, Ridge and ensemble models, reported with confidence intervals and honest out-of-sample metrics
+- Quant terminal UI with cross-sectional rankings, a model leaderboard, PDF briefings and CSV export, plus an optional FastAPI + scikit-learn backend
+
+<img src="https://img.shields.io/badge/React-2f334d?style=flat-square&labelColor=1a1b27&logo=react&logoColor=7AA2F7" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-2f334d?style=flat-square&labelColor=1a1b27&logo=typescript&logoColor=7AA2F7" alt="TypeScript" /> <img src="https://img.shields.io/badge/Express-2f334d?style=flat-square&labelColor=1a1b27&logo=express&logoColor=7AA2F7" alt="Express" /> <img src="https://img.shields.io/badge/Python-2f334d?style=flat-square&labelColor=1a1b27&logo=python&logoColor=7AA2F7" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-2f334d?style=flat-square&labelColor=1a1b27&logo=fastapi&logoColor=7AA2F7" alt="FastAPI" /> <img src="https://img.shields.io/badge/scikit--learn-2f334d?style=flat-square&labelColor=1a1b27&logo=scikitlearn&logoColor=7AA2F7" alt="scikit-learn" /> <img src="https://img.shields.io/badge/SQLite-2f334d?style=flat-square&labelColor=1a1b27&logo=sqlite&logoColor=7AA2F7" alt="SQLite" />
+
+[View repository →](https://github.com/poojabhanushali/HengSeng)
+
+### Full-Stack Platforms
+
+#### [Prowider - Service Lead Marketplace](https://github.com/poojabhanushali/PROWIDER)
+
+> Lead generation and distribution platform that routes customer enquiries to the right service providers.
+
+- Rule-based lead allocation with provider rotation, quotas and subscription management
+- Separate customer, provider and admin experiences - dashboards, a payment workflow, email notifications and real-time SSE updates
+- Firebase Auth and Firestore behind an Express API with Zod validation and rate limiting
+
+<img src="https://img.shields.io/badge/React-2f334d?style=flat-square&labelColor=1a1b27&logo=react&logoColor=7AA2F7" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-2f334d?style=flat-square&labelColor=1a1b27&logo=typescript&logoColor=7AA2F7" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-2f334d?style=flat-square&labelColor=1a1b27&logo=vite&logoColor=7AA2F7" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-2f334d?style=flat-square&labelColor=1a1b27&logo=tailwindcss&logoColor=7AA2F7" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Express-2f334d?style=flat-square&labelColor=1a1b27&logo=express&logoColor=7AA2F7" alt="Express" /> <img src="https://img.shields.io/badge/Firebase-2f334d?style=flat-square&labelColor=1a1b27&logo=firebase&logoColor=7AA2F7" alt="Firebase" /> <img src="https://img.shields.io/badge/Zod-2f334d?style=flat-square&labelColor=1a1b27" alt="Zod" />
+
+[View repository →](https://github.com/poojabhanushali/PROWIDER) &nbsp;·&nbsp; [Live app →](https://prowider-zeta.vercel.app)
+
+#### [DroneTV - Support Assistant & Enquiry Platform](https://github.com/poojabhanushali/FullStack_Chatbot_Task_Pooja_Bhanushali)
+
+> Full-stack support assistant and lead-management platform for a drone services business.
+
+- Rule-based support chatbot with session history and validated enquiry collection inside the chat
+- REST enquiry API with full CRUD, filtering, sorting, pagination and duplicate detection
+- Admin dashboard protected by Firebase authentication and PostgreSQL-backed role checks, with Drizzle ORM over Cloud SQL
+
+<img src="https://img.shields.io/badge/React-2f334d?style=flat-square&labelColor=1a1b27&logo=react&logoColor=7AA2F7" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-2f334d?style=flat-square&labelColor=1a1b27&logo=typescript&logoColor=7AA2F7" alt="TypeScript" /> <img src="https://img.shields.io/badge/Express-2f334d?style=flat-square&labelColor=1a1b27&logo=express&logoColor=7AA2F7" alt="Express" /> <img src="https://img.shields.io/badge/PostgreSQL-2f334d?style=flat-square&labelColor=1a1b27&logo=postgresql&logoColor=7AA2F7" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Drizzle%20ORM-2f334d?style=flat-square&labelColor=1a1b27" alt="Drizzle ORM" /> <img src="https://img.shields.io/badge/Firebase%20Auth-2f334d?style=flat-square&labelColor=1a1b27&logo=firebase&logoColor=7AA2F7" alt="Firebase Auth" /> <img src="https://img.shields.io/badge/Zod-2f334d?style=flat-square&labelColor=1a1b27" alt="Zod" />
+
+[View repository →](https://github.com/poojabhanushali/FullStack_Chatbot_Task_Pooja_Bhanushali)
+
+### Mobile & Web
+
+#### [QuickServe - Home Service Booking](https://github.com/poojabhanushali/QUICKSERVE)
+
+> One booking product shipped twice - a React web app and an offline-first Flutter Android app.
+
+- Transactional SQLite booking flow: date and slot selection, duplicate-booking protection, and cancellation that restores slot availability
+- Service catalogue with search, filters and sorting, booking history, and Material 3 light/dark themes
+- Covered by unit, widget and integration tests on the Flutter side
+
+<img src="https://img.shields.io/badge/Flutter-2f334d?style=flat-square&labelColor=1a1b27&logo=flutter&logoColor=7AA2F7" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-2f334d?style=flat-square&labelColor=1a1b27&logo=dart&logoColor=7AA2F7" alt="Dart" /> <img src="https://img.shields.io/badge/SQLite-2f334d?style=flat-square&labelColor=1a1b27&logo=sqlite&logoColor=7AA2F7" alt="SQLite" /> <img src="https://img.shields.io/badge/Provider-2f334d?style=flat-square&labelColor=1a1b27" alt="Provider" /> <img src="https://img.shields.io/badge/React-2f334d?style=flat-square&labelColor=1a1b27&logo=react&logoColor=7AA2F7" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-2f334d?style=flat-square&labelColor=1a1b27&logo=typescript&logoColor=7AA2F7" alt="TypeScript" />
+
+[View repository →](https://github.com/poojabhanushali/QUICKSERVE) &nbsp;·&nbsp; [Live web app →](https://quickserve-ashen.vercel.app)
+
+<!--
+Project entry template - keep the same structure when adding new work:
+#### [Project name](repository-url)
+> One-line summary.
+- Highlight
+- Highlight
+`Tech` `Tech` `Tech`
+[View repository →](repository-url)
+-->
+
+## Analytics
+
+<p align="center">
+  <a href="https://github.com/poojabhanushali"><img height="165" src="https://github-readme-stats.vercel.app/api?username=poojabhanushali&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&rank_icon=github" alt="Pooja's GitHub stats" /></a>
+  <a href="https://github.com/poojabhanushali"><img height="165" src="https://streak-stats.demolab.com?user=poojabhanushali&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/poojabhanushali"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojabhanushali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/poojabhanushali"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poojabhanushali&theme=tokyonight" alt="Profile summary and contribution graph" /></a>
+</p>
+
+<sub>These cards are generated live by external services - if one fails to load, the same numbers are always available on <a href="https://github.com/poojabhanushali">my GitHub profile</a>.</sub>
+
+## Contact
+
+<p align="center">
+  <a href="https://github.com/poojabhanushali"><img src="https://img.shields.io/badge/GitHub-poojabhanushali-2f334d?style=flat-square&labelColor=1a1b27&logo=github&logoColor=7AA2F7" alt="GitHub: poojabhanushali" /></a>
+  <!-- Add LinkedIn / portfolio / email badges here when available. -->
+</p>
+
+<p align="center"><sub>Open to internships and full-stack / software development opportunities.</sub></p>
+
+<p align="center"><sub>Pooja Bhanushali · M.Sc. IT Student · Full-Stack Developer</sub></p>
