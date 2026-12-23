@@ -121,6 +121,130 @@ Project entry template - keep the same structure when adding new work:
 [View repository →](repository-url)
 -->
 
+## More Projects
+
+A wider selection of my work across full-stack platforms, web apps, mobile apps, AI and data projects. Source repositories for these are private; live demos are linked only where a public deployment was verified.
+
+### Full-Stack Development
+
+**LiveSprint** - Real-time project and task management dashboard for software agencies: role-based access control, WebSocket-driven live updates and background job scheduling.
+<sub>`React` · `TypeScript` · `Express` · `Prisma` · `WebSocket` · `Tailwind CSS`</sub>
+
+**FeedAnt** - Full-stack feed application with a MongoDB/Mongoose data layer, JWT authentication and Gemini API integration.
+<sub>`React` · `Express` · `MongoDB` · `JWT` · `Gemini API`</sub>
+
+**SocietySphere** - Gated community management platform covering residents, visitors, complaints and billing, with switchable role views.
+<sub>`React` · `TypeScript` · `Express` · `Tailwind CSS`</sub>
+
+**Waylink Logistics ERP** - Enterprise transport, cargo and freight management ERP with a React frontend and a REST API backend.
+<sub>`React` · `Vite` · `Node.js` · `REST API`</sub>
+
+**Logistics Operations Suite** - Multi-app logistics platform: FastAPI backend with PostgreSQL and Redis, vendor and Tracky frontends, and an AI admin chatbot UI.
+<sub>`FastAPI` · `PostgreSQL` · `Redis` · `OpenAI` · `React`</sub>
+
+**VoicePilot AI** - AI voice sales agent for B2B teams: real-time spoken qualification, objection handling, recording consent and CRM pipeline intelligence.
+<sub>`React` · `Express` · `Gemini API` · `WebSocket`</sub>
+
+**AIVOA** - Pharmaceutical complaint management copilot with natural-language intake, document extraction and compliance-oriented workflows.
+<sub>`React` · `Redux Toolkit` · `Express` · `Groq AI` · `PDF parsing`</sub>
+
+**VayuSkin** - Skincare e-commerce platform with JWT authentication, file uploads, PDF invoices, QR codes and Cashfree payment integration.
+<sub>`React` · `Express` · `MongoDB` · `Cashfree` · `Tailwind CSS`</sub>
+
+**Freelancer Marketplace** - AI-assisted marketplace with a React client, Express API, WebSocket updates and Gemini integration.
+<sub>`React` · `Express` · `WebSocket` · `Gemini API`</sub>
+
+### Web Development
+
+**FRAME** - Minimalist photography gallery with a focus on typography, spacing and responsive layout.
+<sub>`React` · `Vite` · `Tailwind CSS`</sub>
+
+**Elementum** - Creative digital agency website with a modern landing experience and Gemini integration.
+<sub>`React` · `Vite` · `Tailwind CSS` · `Gemini API`</sub>
+
+**NorthPeak Digital** - Premium single-file agency landing page with a three.js background and zero build step.
+<sub>`HTML` · `CSS` · `JavaScript` · `three.js`</sub>
+
+**Website Console** - React web console with animated sections, built on Create React App.
+<sub>`React` · `Create React App` · `Tailwind CSS` · `react-spring`</sub>
+
+**Resume Builder** - AI-assisted resume builder with live preview and PDF export.
+<sub>`React` · `Vite` · `jsPDF` · `html2canvas`</sub>
+
+**QR Code Generator Suite** - Generate, style and export QR codes as images.
+<sub>`React` · `Vite` · `qrcode.react` · `html-to-image`</sub>
+
+**Palette Generator** - Color palette generator workspace.
+<sub>`React` · `Vite`</sub>
+
+**Password Generator** - Password generator with IndexedDB persistence.
+<sub>`React` · `Vite` · `IndexedDB`</sub>
+
+**Magic Lens** - Playful photo app with image effects and confetti interactions.
+<sub>`React` · `TypeScript` · `Vite` · `canvas-confetti`</sub>
+
+**CareerBridge** - Angular single-page application built with Angular Material and the CDK.
+<sub>`Angular 21` · `Angular Material` · `TypeScript`</sub>
+
+**PDF Toolkit** - Browser PDF workbench: document processing with OCR, DOCX import and ZIP export.
+<sub>`React` · `TypeScript` · `pdf-lib` · `pdf.js` · `Tesseract.js`</sub>
+
+### Mobile Applications
+
+**NOVA** - Flutter social feed with infinite scrolling, pull-to-refresh, Riverpod state management and a Supabase backend.
+<sub>`Flutter` · `Dart` · `Riverpod` · `Supabase`</sub>
+
+**ConnectCall** - 1-to-1 audio/video calling app: Firebase authentication and signaling with WebRTC.
+<sub>`Flutter` · `Dart` · `Firebase` · `WebRTC` · `Riverpod`</sub>
+
+**Barcode App** - Barcode scanning app with networked image loading, CSV export and encrypted local storage.
+<sub>`Flutter` · `Dart` · `Dio`</sub>
+
+**The Color Collector** - Camera-based color hunt game using ML Kit image labeling and confetti rewards.
+<sub>`Flutter` · `Dart` · `ML Kit` · `Provider`</sub>
+
+**FoodXpress** - Flutter food ordering app UI.
+<sub>`Flutter` · `Dart`</sub>
+
+**QuizGame** - Quiz game backed by Firebase Authentication and Cloud Firestore.
+<sub>`Flutter` · `Dart` · `Firebase`</sub>
+
+**Sudoku** - Sudoku game with Provider state management and persisted progress.
+<sub>`Flutter` · `Dart` · `Provider`</sub>
+
+**NotesApp** - Notes app built with Expo and bottom-tab navigation.
+<sub>`React Native` · `Expo`</sub>
+
+**Habit Tracker** - Habit tracking app built with Expo React Native.
+<sub>`React Native` · `Expo`</sub>
+
+**Product Browser** - React Native CLI app for browsing, searching and saving products from the DummyJSON API.
+<sub>`React Native` · `TypeScript`</sub>
+
+### Python & AI Projects
+
+**Prime Trade Testnet Bot** - Binance Futures testnet trading bot with a CLI, Pydantic configuration and python-binance.
+<sub>`Python` · `Binance API` · `Typer` · `Pydantic`</sub>
+
+**Barcode Product Recognition Engine** - Enterprise product recognition engine with 12 independent lookup engines that exhaust every strategy before giving up, using only free public data sources.
+<sub>`Python` · `HTML` · `JavaScript`</sub>
+
+**CodePilot** - AI coding assistant workspace: Monaco editor front end with a prompt library and knowledge base served by an Express API.
+<sub>`React` · `Express` · `Gemini API`</sub>
+
+### Data Analytics & Database Projects
+
+**JollyRX Zoho Console** - Zoho Creator integration console for pharmacy operations: data sync, reports and audit-log dashboards.
+<sub>`React` · `Express` · `Zoho Creator API`</sub>
+
+### Software Development
+
+**MEMEORY** - Interactive browser experience with an onboarding flow, Gemini AI integration and Firebase services.
+<sub>`React` · `Gemini API` · `Firebase`</sub>
+
+**Pyramid** - Full-stack TypeScript starter with a React client, Express 5 + Zod API, shared types and Netlify Functions deployment.
+<sub>`React` · `Express 5` · `Zod` · `Netlify Functions`</sub>
+
 ## Analytics
 
 <p align="center">
